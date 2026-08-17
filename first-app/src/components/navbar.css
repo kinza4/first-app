@@ -1,0 +1,9 @@
+.navbar ul{
+    display: flex;
+    background-color: bisque;
+}
+.navbar ul li{
+    list-style-type: none;
+    padding: 34px;
+
+}

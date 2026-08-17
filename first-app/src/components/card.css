@@ -1,0 +1,14 @@
+.card img{
+    width: 150px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    width: 20vw;
+    margin: 10px;
+    background-color: rgb(203, 151, 87);
+    box-shadow: 2px 2px 4px rgb(88, 87, 87);
+}
